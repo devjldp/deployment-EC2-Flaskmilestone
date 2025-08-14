@@ -1,0 +1,30 @@
+# Python-specific files and directories
+########################################
+# Byte-code and compiled files
+__pycache__/
+*.pyc
+
+# Virtual environment folder
+# Replace 'venv' with the actual name of your virtual environment folder
+venv/
+
+# Local configuration and credentials
+#####################################
+# Environment variables file (CRITICAL for security)
+.env
+
+# Local database files (e.g., for SQLite)
+*.sqlite3
+
+# IDE-specific directories and files
+####################################
+.vscode/     # Visual Studio Code settings and files
+.idea/       # PyCharm/IntelliJ IDEA project files
+.DS_Store    # macOS
+Thumbs.db    # Windows
+
+# Log files and temporary output
+###############################
+*.log
+logs/
+/tmp/
